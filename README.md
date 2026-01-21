@@ -41,31 +41,6 @@ O sistema visa reduzir o "excesso" de filas, facilitar os pedidos nas lanchonete
 
 ---
 
-## 📦 Como executar o projeto
-
-Siga as instruções abaixo para rodar a aplicação em sua máquina local.
-
-### Pré-requisitos
-Certifique-se de ter o **Node.js** instalado em sua máquina.
-
-### Passo a passo
-
-1. **Clone o repositório**
-  ```bash  
-   git clone [https://github.com/SEU-USUARIO/puc-menuflash.git](https://github.com/SEU-USUARIO/puc-menuflash.git)
-
-2. **Entre na pasta do projeto**
-   cd puc-menuflash
-
-3. **Instale as dependências - Este comando instalará o json-server necessário para rodar a API.**
-   npm install
-
-4. **Inicie a aplicação Execute o comando abaixo para iniciar o servidor e abrir o site.**
-   npm start
-
-O servidor será iniciado na porta 3000. 
-Acesse pelo navegador: http://localhost:3000
-
 ## ## 📸 Galeria de Telas
 
 ### 📱 Mobile
@@ -103,3 +78,28 @@ Acesse pelo navegador: http://localhost:3000
 | Peça Novamente | Admin (Itens) |
 | :---: | :---: |
 | ![Peça Novamente](img/desktop9.png) | ![Admin](img/desktop10.png) |
+
+## 📦 Como executar o projeto
+
+Siga as instruções abaixo para rodar a aplicação em sua máquina local.
+
+### Pré-requisitos
+Certifique-se de ter o **Node.js** instalado em sua máquina.
+
+### Passo a passo
+
+1. **Clone o repositório**
+  ```bash  
+   git clone [https://github.com/SEU-USUARIO/puc-menuflash.git](https://github.com/SEU-USUARIO/puc-menuflash.git)
+
+2. **Entre na pasta do projeto**
+   cd puc-menuflash
+
+3. **Instale as dependências - Este comando instalará o json-server necessário para rodar a API.**
+   npm install
+
+4. **Inicie a aplicação Execute o comando abaixo para iniciar o servidor e abrir o site.**
+   npm start
+
+O servidor será iniciado na porta 3000. 
+Acesse pelo navegador: http://localhost:3000.
