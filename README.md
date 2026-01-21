@@ -66,26 +66,40 @@ Certifique-se de ter o **Node.js** instalado em sua máquina.
 O servidor será iniciado na porta 3000. 
 Acesse pelo navegador: http://localhost:3000
 
-## EXEMPLOS DE TELA:
+## ## 📸 Galeria de Telas
 
-![TELA PRINCIPAL MOBILE](img/mobile1.png)
-![TELA CAMPUS MOBILE](img/mobile2.png)
-![TELA LANCHONETE MOBILE](mobile3.png)
-![TELA NAVBAR MOBILE](mobile4.png)
-![TELA LOGIN MOBILE](mobile5.png)
-![TELA CARRINHO MOBILE](mobile6.png)
-![TELA PAGAMENTO MOBILE](mobile7.png)
-![TELA MODAL MOBILE](mobile8.png)
-![TELA PEÇA NOVAMENTE MOBILE](mobile9.png)
-![TELA ADMINISTRADOR - GERENCIAR ITENS MOBILE](mobile10.png)
+### 📱 Mobile
+| Tela Principal | Campus | Lanchonete | Navbar |
+| :---: | :---: | :---: | :---: |
+| ![Principal](img/mobile1.png) | ![Campus](img/mobile2.png) | ![Lanchonete](img/mobile3.png) | ![Navbar](img/mobile4.png) |
 
-![TELA PRINCIPAL DESKTOP](img/desktop1.png)
-![TELA CAMPUS DESKTOP](img/desktop2.png)
-![TELA LANCHONETE DESKTOP](desktop3.png)
-![TELA NAVBAR DESKTOP](desktop4.png)
-![TELA LOGIN DESKTOP](desktop5.png)
-![TELA CARRINHO DESKTOP](desktop6.png)
-![TELA PAGAMENTO DESKTOP](desktop7.png)
-![TELA MODAL DESKTOP](desktop8.png)
-![TELA PEÇA NOVAMENTE DESKTOP](desktop9.png)
-![TELA ADMINISTRADOR - GERENCIAR ITENS DESKTOP](desktop10.png)
+| Login | Carrinho | Pagamento | Modal |
+| :---: | :---: | :---: | :---: |
+| ![Login](img/mobile5.png) | ![Carrinho](img/mobile6.png) | ![Pagamento](img/mobile7.png) | ![Modal](img/mobile8.png) |
+
+| Peça Novamente | Admin (Itens) |
+| :---: | :---: |
+| ![Peça Novamente](img/mobile9.png) | ![Admin](img/mobile10.png) |
+
+---
+
+### 💻 Desktop
+| Tela Principal | Campus |
+| :---: | :---: |
+| ![Principal](img/desktop1.png) | ![Campus](img/desktop2.png) |
+
+| Lanchonete | Navbar |
+| :---: | :---: |
+| ![Lanchonete](img/desktop3.png) | ![Navbar](img/desktop4.png) |
+
+| Login | Carrinho |
+| :---: | :---: |
+| ![Login](img/desktop5.png) | ![Carrinho](img/desktop6.png) |
+
+| Pagamento | Modal |
+| :---: | :---: |
+| ![Pagamento](img/desktop7.png) | ![Modal](img/desktop8.png) |
+
+| Peça Novamente | Admin (Itens) |
+| :---: | :---: |
+| ![Peça Novamente](img/desktop9.png) | ![Admin](img/desktop10.png) |
