@@ -41,43 +41,41 @@ O sistema visa reduzir o "excesso" de filas, facilitar os pedidos nas lanchonete
 
 ---
 
-## ## 📸 Galeria de Telas
+## 📸 Galeria de Telas
 
-### 📱 Mobile
-| Tela Principal | Campus | Lanchonete | Navbar |
-| :---: | :---: | :---: | :---: |
-| ![Principal](img/mobile1.png) | ![Campus](img/mobile2.png) | ![Lanchonete](img/mobile3.png) | ![Navbar](img/mobile4.png) |
+<details>
+  <summary><b>📱 Clique para ver as telas MOBILE</b></summary>
+  
+  <div align="center">
+    <img src="img/mobile1.png" width="200px">
+    <img src="img/mobile2.png" width="200px">
+    <img src="img/mobile3.png" width="200px">
+    <img src="img/mobile4.png" width="200px">
+    <img src="img/mobile5.png" width="200px">
+    <img src="img/mobile6.png" width="200px">
+    <img src="img/mobile7.png" width="200px">
+    <img src="img/mobile8.png" width="200px">
+    <img src="img/mobile9.png" width="200px">
+    <img src="img/mobile10.png" width="200px">
+  </div>
+</details>
 
-| Login | Carrinho | Pagamento | Modal |
-| :---: | :---: | :---: | :---: |
-| ![Login](img/mobile5.png) | ![Carrinho](img/mobile6.png) | ![Pagamento](img/mobile7.png) | ![Modal](img/mobile8.png) |
+<details>
+  <summary><b>💻 Clique para ver as telas DESKTOP</b></summary>
+  
+  <br>
+  <img src="img/desktop1.png" width="100%">
+  <img src="img/desktop2.png" width="100%">
+  <img src="img/desktop3.png" width="100%">
+  <img src="img/desktop4.png" width="100%">
+  <img src="img/desktop5.png" width="100%">
+  <img src="img/desktop6.png" width="100%">
+  <img src="img/desktop7.png" width="100%">
+  <img src="img/desktop8.png" width="100%">
+  <img src="img/desktop9.png" width="100%">
+  <img src="img/desktop10.png" width="100%">
 
-| Peça Novamente | Admin (Itens) |
-| :---: | :---: |
-| ![Peça Novamente](img/mobile9.png) | ![Admin](img/mobile10.png) |
-
----
-
-### 💻 Desktop
-| Tela Principal | Campus |
-| :---: | :---: |
-| ![Principal](img/desktop1.png) | ![Campus](img/desktop2.png) |
-
-| Lanchonete | Navbar |
-| :---: | :---: |
-| ![Lanchonete](img/desktop3.png) | ![Navbar](img/desktop4.png) |
-
-| Login | Carrinho |
-| :---: | :---: |
-| ![Login](img/desktop5.png) | ![Carrinho](img/desktop6.png) |
-
-| Pagamento | Modal |
-| :---: | :---: |
-| ![Pagamento](img/desktop7.png) | ![Modal](img/desktop8.png) |
-
-| Peça Novamente | Admin (Itens) |
-| :---: | :---: |
-| ![Peça Novamente](img/desktop9.png) | ![Admin](img/desktop10.png) |
+  </details>
 
 ## 📦 Como executar o projeto
 
@@ -89,17 +87,28 @@ Certifique-se de ter o **Node.js** instalado em sua máquina.
 ### Passo a passo
 
 1. **Clone o repositório**
-  ```bash  
+```bash  
    git clone [https://github.com/SEU-USUARIO/puc-menuflash.git](https://github.com/SEU-USUARIO/puc-menuflash.git)
 
+```
+
 2. **Entre na pasta do projeto**
+```bash  
    cd puc-menuflash
 
+```
+
 3. **Instale as dependências - Este comando instalará o json-server necessário para rodar a API.**
+```bash  
    npm install
 
+```
+
 4. **Inicie a aplicação Execute o comando abaixo para iniciar o servidor e abrir o site.**
+```bash 
    npm start
+
+```
 
 O servidor será iniciado na porta 3000. 
 Acesse pelo navegador: http://localhost:3000.
