@@ -1,0 +1,19 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.tracking-container {
+    max-width: 600px;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+} 
+#tituloPrincipal {
+  font-family: "Poppins", sans-serif;
+  margin-top: 7px;
+  font-weight: 200;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 30px;
+}

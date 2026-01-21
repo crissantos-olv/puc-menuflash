@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "json-server": "^0.17.0"
+  },
+  "name": "puc-menuflash",
+  "version": "1.0.0",
+  "main": "server.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "json-server --watch src/db/db.json --static ./src/public --port 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Fábio Cordeiro",
+  "license": "ISC",
+  "description": ""
+}

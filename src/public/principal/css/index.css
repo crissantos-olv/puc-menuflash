@@ -1,0 +1,88 @@
+.campus-card {
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.campus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.campus-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    transition: transform 0.3s ease;
+}
+
+.campus-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-img-overlay {
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    padding: 1rem;
+}
+
+.campus-card .card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: white;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+    margin: 0;
+    line-height: 1.2;
+    word-break: break-word;
+}
+
+#tituloPrincipal {
+    font-family: "Poppins", sans-serif;
+    margin-top: 7px;
+    font-weight: 200;
+    font-style: normal;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+
+.card-indisponivel {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+@media (max-width: 576px) {
+  .card {
+    width: 100% !important;
+    max-width: 80%;
+    margin: 0 auto;
+  }
+
+  .card img {
+    height: 100% !important;
+    object-fit: cover;
+  }
+
+  .card .card-title {
+    font-size: 1.5rem;
+  }
+
+  .card .card-body {
+    padding: 0.75rem;
+  }
+}
